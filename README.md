@@ -5,7 +5,7 @@ NES / Famicom • Bandai • 1988 • Versão 1.00
 
 ## ⬇️ Download
 
-[![Baixar tradução v1.00](https://img.shields.io/badge/Baixar_tradu%C3%A7%C3%A3o-v1.00-238636?style=for-the-badge)](https://github.com/lvictorma/saint-seiya-ougon-densetsu-kanketsu-hen-ptbr/releases/download/v1.00/cavzod2-v1.00.zip)
+[![Baixar tradução v1.00](https://img.shields.io/badge/Baixar_tradu%C3%A7%C3%A3o-v1.00-238636?style=for-the-badge)](https://github.com/lvictorma/saint-seiya-ougon-densetsu-kanketsu-hen-ptbr/releases/download/v1.00/Saint-Seiya-Ougon-Densetsu-Kanketsu-Hen-NES-PTBR-v1.00.zip)
 
 **[Página da release v1.00](https://github.com/lvictorma/saint-seiya-ougon-densetsu-kanketsu-hen-ptbr/releases/tag/v1.00)** · [Todas as versões](https://github.com/lvictorma/saint-seiya-ougon-densetsu-kanketsu-hen-ptbr/releases)
 
@@ -29,7 +29,7 @@ A tradução de LVICTOR, realizada em parceria com o Magic Team, foi originalmen
 | Idioma original | Japonês |
 | Base da tradução | Versão em inglês de Djinn e aishsha |
 | Tradução | Português brasileiro |
-| Projeto | Soldier Dream Projects |
+| Projeto | **Soldier Dream Projects** |
 | Versão pública | v1.00 |
 | Status | Tradução concluída — relançamento |
 
@@ -42,11 +42,11 @@ A tradução de LVICTOR, realizada em parceria com o Magic Team, foi originalmen
 
 ## 🖼️ Capturas de tela
 
-**Tela inicial**
+### Tela inicial
 
 <p align="center"><img src="screenshots/01-titulo.png" width="384" alt="Tela inicial"></p>
 
-**Interfaces e campanha**
+### Interfaces e campanha
 
 | Mapa das Doze Casas | Seleção de personagens | Dados de poder |
 | :---: | :---: | :---: |
@@ -56,7 +56,7 @@ A tradução de LVICTOR, realizada em parceria com o Magic Team, foi originalmen
 | :---: | :---: | :---: |
 | <img src="screenshots/05-dialogo.png" width="256" alt="Diálogo da campanha"> | <img src="screenshots/06-mu.png" width="256" alt="Encontro com Mu"> | <img src="screenshots/07-menu.png" width="256" alt="Menu de combate"> |
 
-**Ação, diálogos e progressão**
+### Ação, diálogos e progressão
 
 | Ação com Seiya | Ação com Shiryu | Ação com Hyoga |
 | :---: | :---: | :---: |
@@ -68,7 +68,7 @@ A tradução de LVICTOR, realizada em parceria com o Magic Team, foi originalmen
 
 Capturas da versão brasileira no Mesen 2.1.1. [Galeria completa](gallery.png).
 
-## 🛠️ Desenvolvimento
+## ⚙️ Desenvolvimento
 
 A tradução brasileira foi realizada a partir da versão em inglês, com o trabalho de hacking, programação e edição gráfica de Djinn e a tradução do japonês para o inglês de aishsha. O relançamento mantém integralmente o IPS de 2010, sem alterações editoriais ou técnicas.
 
@@ -84,7 +84,7 @@ A tradução foi concluída em 2010, com revisão in-game registrada na document
 
 ## 🔧 Instruções de instalação
 
-Extraia o ZIP e aplique `cavzod2_v1.0.ips` à sua própria cópia da ROM japonesa compatível, utilizando um aplicador IPS, como Lunar IPS ou Floating IPS. Abra a ROM traduzida em um emulador NES, como Mesen. Confira os dados abaixo para identificar a ROM-base e o resultado esperado.
+Extraia o ZIP e aplique `Saint-Seiya-Ougon-Densetsu-Kanketsu-Hen-NES-PTBR-v1.00.ips` à sua própria cópia da ROM japonesa compatível, utilizando um aplicador IPS, como Lunar IPS ou Floating IPS. Abra a ROM traduzida em um emulador NES, como Mesen. Confira os dados abaixo para identificar a ROM-base e o resultado esperado.
 
 | Verificação | Original (JP) | Tradução (PT-BR) |
 | --- | --- | --- |
@@ -102,20 +102,29 @@ Erros, inconsistências e sugestões poderão ser encaminhados pela seção [Iss
 
 ## 👤 Créditos
 
+### Tradução e desenvolvimento
+
 | Responsável | Contribuição |
 | --- | --- |
-| LVICTOR | Tradução do inglês para o português brasileiro |
-| Magic Team | Parceria na tradução brasileira |
-| Djinn | Hacking, programação e edição de gráficos |
-| aishsha | Tradução do japonês para o inglês |
-| Soldier Dream Projects | Relançamento e preservação |
+| **LVICTOR** | Tradução do inglês para o português brasileiro |
+| **Magic Team** | Parceria na tradução brasileira |
+| **Djinn** | Hacking, programação e edição de gráficos |
+| **aishsha** | Tradução do japonês para o inglês |
+| **Soldier Dream Projects** | Relançamento e preservação |
 
-**Obra original:** Masami Kurumada, Shueisha, Toei Animation e Bandai.
+### Obra original
 
-## 🔗 Links oficiais
+- **Masami Kurumada** — criação de Saint Seiya.
+- **Shueisha e Toei Animation** — titulares associados à obra original e à adaptação animada.
+- **Bandai (1988)** — publicação do jogo original.
 
+## 🌐 Links oficiais
+
+- [Soldier Dream Projects — Portal oficial](https://lvictorma.github.io/)
 - [Soldier Dream Projects — GitHub](https://github.com/lvictorma)
-- [Saint Seiya: Ougon Densetsu Hen — Perfect Edition](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr)
+- [Saint Seiya: Ougon Densetsu — NES](https://github.com/lvictorma/saint-seiya-ougon-densetsu-ptbr)
+- [Saint Seiya: Ougon Densetsu Hen — Perfect Edition (WonderSwan Color)](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr)
+- [Saint Seiya: Saint Paradise — Game Boy](https://github.com/lvictorma/saint-seiya-paradise-ptbr)
 
 ## 📌 Aviso legal
 
@@ -123,6 +132,6 @@ Projeto independente, não oficial e sem fins lucrativos. Nenhuma ROM completa �
 
 ---
 
-**SOLDIER DREAM PROJECTS**  
+**[SOLDIER DREAM PROJECTS](https://lvictorma.github.io/)**  
 Inovação e Nostalgia  
 DEV • RETRO • WEB
