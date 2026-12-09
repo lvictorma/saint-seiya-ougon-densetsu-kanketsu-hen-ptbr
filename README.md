@@ -3,7 +3,7 @@
 **Os Cavaleiros do Zodíaco: A Lenda Dourada Parte Final**  
 NES / Famicom • Bandai • 1988 • Versão 1.00
 
-![Tela inicial](screenshots/01-titulo.png)
+<img src="screenshots/01-titulo.png" width="600" alt="Tela inicial">
 
 ## ⬇️ Downloads
 
