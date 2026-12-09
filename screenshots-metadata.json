@@ -1,0 +1,85 @@
+{
+  "rom_crc32": "290B04CE",
+  "emulator": "Mesen 2.1.1",
+  "note": "Capturas de execução da ROM brasileira. Recorte do viewport e ampliação por vizinho mais próximo; não são evidência de conclusão integral da campanha.",
+  "screenshots": [
+    {
+      "file": "screenshots/01-titulo.png",
+      "caption": "Tela inicial",
+      "source": "NES2-atualizacao-github/screenshots/01-tela-de-titulo.png",
+      "source_sha256": "4f7573766dbca7baa0ccedadee5e4058c12a1fefd6504a5b104271fa63ce3101"
+    },
+    {
+      "file": "screenshots/02-mapa.png",
+      "caption": "Mapa das Doze Casas",
+      "source": "nes2_audit13/01-mapa.png",
+      "source_sha256": "14f037925fd6dd1c64d7b6a43e80c4027814191c4dc44d4e1ea79d0644d2d04d"
+    },
+    {
+      "file": "screenshots/03-personagens.png",
+      "caption": "Seleção de personagens",
+      "source": "nes2_audit13/02-personagens.png",
+      "source_sha256": "249d8856b23cb17a40fb99e70d472c3a70f3fd6bdef79e2f16f65a03a27a1506"
+    },
+    {
+      "file": "screenshots/04-atributos.png",
+      "caption": "Dados de poder",
+      "source": "nes2_audit13/04-atributos-iniciais.png",
+      "source_sha256": "09648583c6db25de4dea33f17ceb4a0f2ca403f600801ce408106d816d8f5e66"
+    },
+    {
+      "file": "screenshots/05-dialogo.png",
+      "caption": "Diálogo da campanha",
+      "source": "nes2_audit13/03-dialogo.png",
+      "source_sha256": "50393ca749b32a052a151e121eaedd42277d67f8ab9da7ea518ef069db905e97"
+    },
+    {
+      "file": "screenshots/06-mu.png",
+      "caption": "Encontro com Mu",
+      "source": "nes2_audit13/10-mu.png",
+      "source_sha256": "6e25456d22aac6b6daea8408ba35568d3868f292725c9d7877b6c680bc525848"
+    },
+    {
+      "file": "screenshots/07-menu.png",
+      "caption": "Menu de combate",
+      "source": "nes2_audit13/11-mu-menu.png",
+      "source_sha256": "1fb0b88e86c4893bb3529a7cf134a5011affbc75b3dd160b2ea59984fe1ffaf6"
+    },
+    {
+      "file": "screenshots/08-seiya.png",
+      "caption": "Ação com Seiya",
+      "source": "nes2_audit13/16-touro-salto.png",
+      "source_sha256": "f7e19b1087e7dc82cdddd206333a1e33eccdad406f046fce930d9843393aec19"
+    },
+    {
+      "file": "screenshots/09-shiryu.png",
+      "caption": "Ação com Shiryu",
+      "source": "NES2-atualizacao-github/screenshots/04-acao-shiryu.png",
+      "source_sha256": "4fe1fa5a2e46edeec3c4e6663811d5d51f30fd4f0218331ece2e18a6896dec44"
+    },
+    {
+      "file": "screenshots/10-hyoga.png",
+      "caption": "Ação com Hyoga",
+      "source": "NES2-atualizacao-github/screenshots/05-acao-hyoga.png",
+      "source_sha256": "aad17a8b4ed4f80227db9f70437722523401708c3587f9ac1045199d676f08b4"
+    },
+    {
+      "file": "screenshots/11-shun.png",
+      "caption": "Ação com Shun",
+      "source": "NES2-atualizacao-github/screenshots/06-acao-shun.png",
+      "source_sha256": "6ce4850f2edffb97420208eecccda81ab343ff07b94c41de9cddea715329a143"
+    },
+    {
+      "file": "screenshots/12-aldebaran.png",
+      "caption": "Diálogo com Aldebaran",
+      "source": "nes2_audit13/17-aldebaran-dialogo.png",
+      "source_sha256": "c6a63e6ec23a57063a127f9e4ccb2cc9fbc3b872a25b0950f9b874212cea83fa"
+    },
+    {
+      "file": "screenshots/13-senha.png",
+      "caption": "Senha de progresso",
+      "source": "nes2_audit13/14-senha-pos-aries.png",
+      "source_sha256": "8b6ea5892462135591d40fdf7b8cd4331c221d0cc5529c723019a7a31815df56"
+    }
+  ]
+}
