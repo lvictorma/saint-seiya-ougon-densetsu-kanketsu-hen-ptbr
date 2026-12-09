@@ -70,8 +70,8 @@ A tradução brasileira foi realizada a partir da versão em inglês, com o trab
 
 ## 🧪 Testes e validações
 
-- Aplicação do IPS original sobre a ROM japonesa, com resultado  idêntico à ROM brasileira de referência.
-- Testes em Mesen 2.1.1: interfaces, diálogos, etapas de ação e progressão até o fim do jogo.
+- Aplicação do IPS original sobre a ROM japonesa, com resultado idêntico à ROM brasileira de referência.
+- Testes em Mesen 2.1.1: interfaces, diálogos e trechos de ação e progressão da campanha, sem nova conclusão integral confirmada.
 - Testes originais em Nester e Nesticle, registrados no leia-me de 2010.
 
 ## 📋 Estado da tradução
