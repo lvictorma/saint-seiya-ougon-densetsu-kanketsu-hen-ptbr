@@ -44,12 +44,6 @@ A tradução de LVICTOR, realizada em parceria com o Magic Team, foi originalmen
 
 ## 🖼️ Capturas de tela
 
-### Tela inicial
-
-<p align="center"><img src="screenshots/01-titulo.png" width="384" alt="Tela inicial"></p>
-
-### Interfaces e campanha
-
 | Mapa das Doze Casas | Seleção de personagens | Dados de poder |
 | :---: | :---: | :---: |
 | <img src="screenshots/02-mapa.png" width="256" alt="Mapa das Doze Casas"> | <img src="screenshots/03-personagens.png" width="256" alt="Seleção de personagens"> | <img src="screenshots/04-atributos.png" width="256" alt="Dados de poder"> |
