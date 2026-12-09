@@ -3,6 +3,8 @@
 **Os Cavaleiros do Zodíaco: A Lenda Dourada Parte Final**  
 NES / Famicom • Bandai • 1988 • Versão 1.00
 
+![Tela inicial](screenshots/01-titulo.png)
+
 ## ⬇️ Download
 
 [![Baixar tradução v1.00](https://img.shields.io/badge/Baixar_tradu%C3%A7%C3%A3o-v1.00-238636?style=for-the-badge)](https://github.com/lvictorma/saint-seiya-ougon-densetsu-kanketsu-hen-ptbr/releases/download/v1.00/Saint-Seiya-Ougon-Densetsu-Kanketsu-Hen-NES-PTBR-v1.00.zip)
